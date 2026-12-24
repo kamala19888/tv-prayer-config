@@ -1,0 +1,21 @@
+# فيديو الأطفال: لا يظهر في التطبيق إلا ما تضيفه هنا.
+# العنوان في سطر، ورابط يوتيوب في السطر التالي. ثلاثة أنواع من الروابط:
+#   فيديو:        https://www.youtube.com/watch?v=VIDEO_ID   أو  https://youtu.be/VIDEO_ID
+#   قائمة تشغيل:  https://www.youtube.com/playlist?list=PL...
+#   قناة كاملة:   https://www.youtube.com/channel/UC...
+#
+# مثال (احذف علامة # من السطرين):
+# اسم الفيديو
+# https://www.youtube.com/watch?v=VIDEO_ID
+
+تعليم الوضوء مع زكريا
+https://www.youtube.com/watch?v=y3Hd5srW_ak
+
+تعليم الصلاة مع زكريا
+https://www.youtube.com/watch?v=edL3W38ODd4
+
+تعليم صلاة العشاء مع زكريا
+https://www.youtube.com/watch?v=NW4Le9Z-5Mo
+
+قناة تعلم مع زكريا (كل الفيديوهات)
+https://www.youtube.com/channel/UCtlcIZVBdFPSAtCoNZsTusg
