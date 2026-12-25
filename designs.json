@@ -1,0 +1,122 @@
+{
+ "designs": [
+  {
+   "id": "classic",
+   "name": "الحالي",
+   "published": true,
+   "accent": "#248a3d",
+   "dim": 5,
+   "photoSec": 30,
+   "show": {
+    "date": true,
+    "seconds": true,
+    "place": true,
+    "weather": true,
+    "next": true,
+    "hadith": true
+   },
+   "layout": "classic",
+   "bg": "photos",
+   "clock": "digital",
+   "size": "l",
+   "anim": "fade",
+   "font": "cairo",
+   "clockFont": "cairo"
+  },
+  {
+   "id": "center",
+   "name": "ساعة في الوسط",
+   "published": true,
+   "accent": "#248a3d",
+   "dim": 70,
+   "photoSec": 30,
+   "show": {
+    "date": true,
+    "seconds": true,
+    "place": true,
+    "weather": true,
+    "next": true,
+    "hadith": true
+   },
+   "layout": "center",
+   "bg": "photos",
+   "clock": "digital",
+   "size": "m",
+   "anim": "slide",
+   "font": "plex",
+   "clockFont": "plex"
+  },
+  {
+   "id": "bottom",
+   "name": "المواقيت أسفل",
+   "published": true,
+   "accent": "#248a3d",
+   "dim": 70,
+   "photoSec": 30,
+   "show": {
+    "date": true,
+    "seconds": true,
+    "place": true,
+    "weather": true,
+    "next": true,
+    "hadith": true
+   },
+   "layout": "bottom",
+   "bg": "photos",
+   "clock": "digital",
+   "size": "m",
+   "anim": "slide",
+   "font": "plex",
+   "clockFont": "plex"
+  },
+  {
+   "id": "side",
+   "name": "عمود جانبي",
+   "published": true,
+   "accent": "#248a3d",
+   "dim": 70,
+   "photoSec": 30,
+   "show": {
+    "date": true,
+    "seconds": true,
+    "place": true,
+    "weather": true,
+    "next": true,
+    "hadith": true
+   },
+   "layout": "side",
+   "bg": "photos",
+   "clock": "digital",
+   "size": "m",
+   "anim": "slide",
+   "font": "plex",
+   "clockFont": "plex"
+  },
+  {
+   "id": "quiet",
+   "name": "هادئ",
+   "published": true,
+   "accent": "#9fb8ad",
+   "dim": 70,
+   "photoSec": 30,
+   "show": {
+    "date": true,
+    "seconds": true,
+    "place": true,
+    "weather": true,
+    "next": true,
+    "hadith": true
+   },
+   "layout": "quiet",
+   "bg": "black",
+   "clock": "digital",
+   "size": "m",
+   "anim": "slide",
+   "font": "plex",
+   "clockFont": "plex"
+  }
+ ],
+ "defaults": [
+  "classic"
+ ]
+}
