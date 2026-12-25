@@ -50,9 +50,6 @@ https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/ind
 الشرق للأخبار
 https://live-news.asharq.com/asharq.m3u8
 
-تلفزيون سوريا
-https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-
 فرانس 24 عربي
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
 
@@ -69,3 +66,14 @@ https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 
 أطفال ومواهب
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+
+## سوريا
+
+تلفزيون سوريا
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+
+سما القدس
+https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
+
+برايم
+https://cdn.bestream.io/prime/prime.m3u8
