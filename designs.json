@@ -64,10 +64,10 @@
    "layout": "bottom",
    "bg": "photos",
    "clock": "digital",
-   "size": "m",
-   "anim": "slide",
-   "font": "plex",
-   "clockFont": "plex"
+   "size": "l",
+   "anim": "fade",
+   "font": "cairo",
+   "clockFont": "cairo"
   },
   {
    "id": "side",
