@@ -21,7 +21,19 @@ https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 إذاعة القرآن الكريم — الشارقة
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
 
+## وثائقية
+
+الجزيرة الوثائقية
+https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+
+الشرق الوثائقية
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+
+الشرق ديسكفري
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+
 ## الأخبار
+
 الجزيرة
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 
@@ -52,17 +64,8 @@ https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 TRT عربي
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 
-## وثائقية
-الجزيرة الوثائقية
-https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
-
-الشرق الوثائقية
-https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
-
-الشرق ديسكفري
-https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
-
 ## قنوات الأطفال
+
 سبيستون
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 
