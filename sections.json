@@ -1,0 +1,45 @@
+{
+ "tabs": [
+  {
+   "id": "live",
+   "show": true
+  },
+  {
+   "id": "quran",
+   "show": true
+  },
+  {
+   "id": "adhkar",
+   "show": true
+  },
+  {
+   "id": "hadith",
+   "show": true
+  },
+  {
+   "id": "pray",
+   "show": true
+  },
+  {
+   "id": "nasheed",
+   "show": true
+  },
+  {
+   "id": "video",
+   "show": true
+  },
+  {
+   "id": "podcast",
+   "show": false
+  },
+  {
+   "id": "city",
+   "show": true
+  },
+  {
+   "id": "exit",
+   "show": true
+  }
+ ],
+ "startup": ""
+}
