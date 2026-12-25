@@ -38,13 +38,13 @@
     "next": true,
     "hadith": true
    },
-   "layout": "center",
+   "layout": "bottom",
    "bg": "photos",
    "clock": "digital",
    "size": "m",
-   "anim": "slide",
-   "font": "plex",
-   "clockFont": "plex"
+   "anim": "fade",
+   "font": "cairo",
+   "clockFont": "cairo"
   },
   {
    "id": "bottom",
