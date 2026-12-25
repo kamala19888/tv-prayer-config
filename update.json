@@ -1,9 +1,22 @@
 {
-  "versionCode": 5,
-  "version": "2.3",
-  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v5/tvdream.apk",
+  "versionCode": 6,
+  "version": "2.4",
+  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v6/tvdream.apk",
   "upcoming": [],
   "history": [
+    {
+      "code": 6,
+      "version": "2.4",
+      "date": "2026-12-25",
+      "notes": [
+        "مزامنة تلقائية: تصل القنوات والقوائم والصور والأقسام دون إعادة فتح التطبيق",
+        "تصاميم لشاشة التوقف وخطوط عربية، من «الإعدادات ← تصميم الشاشة»",
+        "قسم «بودكست» جديد",
+        "وضع النوم: شاشة هادئة يظهر فيها الأذان في وقته",
+        "قناة قطر للقرآن عند الفتح، ومفضلة للقنوات، وشرح تفاعلي جديد",
+        "شريط مشغّل موجيّ وحركة جديدة للخلفيات"
+      ]
+    },
     {
       "code": 5,
       "version": "2.3",
