@@ -4,21 +4,21 @@
 
 ## القرآن الكريم
 
-قناة القرآن الكريم — مكة المكرمة
+قطر للقرآن الكريم
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+
+مكة المكرمة
 https://win.holol.com/live/quran/playlist.m3u8
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 
-قناة السنة النبوية — المدينة المنورة
+قناة السنة النبوية
 https://win.holol.com/live/sunnah/playlist.m3u8
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 
-قناة قطر للقرآن الكريم
-https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
-
-إذاعة القرآن الكريم — السعودية
+إذاعة القرآن الكريم
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 
-إذاعة القرآن الكريم — الشارقة
+إذاعة القرآن الكريم
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
 
 ## وثائقية
