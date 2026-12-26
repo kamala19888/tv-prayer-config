@@ -1,10 +1,20 @@
 {
-  "versionCode": 12,
-  "version": "3.0",
-  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v12/tvdream.apk",
-  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v12/tvdream-compat.apk",
+  "versionCode": 13,
+  "version": "3.1",
+  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v13/tvdream.apk",
+  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v13/tvdream-compat.apk",
   "upcoming": [],
   "history": [
+    {
+      "code": 13,
+      "version": "3.1",
+      "date": "2026-12-27",
+      "notes": [
+        "اربط شاشتك بحساب أُنس الدار لمزامنة المفضلة وموضع المشاهدة والمدينة وإعدادات العرض على خمسة أجهزة كحد أقصى. يمكنك أيضًا الاستمرار كضيف.",
+        "أضف فيديو واحدًا أو قائمة تشغيل كاملة من «مكتبتي» في الموقع لتظهر على شاشاتك المرتبطة.",
+        "تابع كل حلقة من موضعها المحفوظ مع شريط تحكّم واحد لمشغّل يوتيوب."
+      ]
+    },
     {
       "code": 12,
       "version": "3.0",
