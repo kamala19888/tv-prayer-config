@@ -1,10 +1,19 @@
 {
-  "versionCode": 15,
-  "version": "3.3",
-  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v15/tvdream.apk",
-  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v15/tvdream-compat.apk",
+  "versionCode": 16,
+  "version": "3.4",
+  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v16/tvdream.apk",
+  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v16/tvdream-compat.apk",
   "upcoming": [],
   "history": [
+    {
+      "code": 16,
+      "version": "3.4",
+      "date": "2026-12-27",
+      "notes": [
+        "في مشغّل يوتيوب على التلفاز، استخدم اليمين واليسار لمعاينة الوقت بفواصل ١٠ ثوانٍ، ثم اضغط موافق للتشغيل أو رجوع للإلغاء.",
+        "افتح أدوات التشغيل بالسهم للأعلى أو الأسفل، واختر التالي أو السابق مع حفظ موضع كل فيديو."
+      ]
+    },
     {
       "code": 15,
       "version": "3.3",
