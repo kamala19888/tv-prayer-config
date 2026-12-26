@@ -1,10 +1,20 @@
 {
-  "versionCode": 14,
-  "version": "3.2",
-  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v14/tvdream.apk",
-  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v14/tvdream-compat.apk",
+  "versionCode": 15,
+  "version": "3.3",
+  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v15/tvdream.apk",
+  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v15/tvdream-compat.apk",
   "upcoming": [],
   "history": [
+    {
+      "code": 15,
+      "version": "3.3",
+      "date": "2026-12-27",
+      "notes": [
+        "افتح أدوات مشغّل يوتيوب بالسهم للأعلى أو الأسفل واختر الحلقة التالية أو السابقة دون تبديلها بالخطأ.",
+        "استكمل كل فيديو من موضعه وتعرّف على الفيديوهات التي أكملت مشاهدتها.",
+        "عرّف شاشتك برقم مؤقت واضبط المدينة والتصميم والأذان والمحتوى من حسابك."
+      ]
+    },
     {
       "code": 14,
       "version": "3.2",
