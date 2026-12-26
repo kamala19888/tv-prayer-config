@@ -1,9 +1,18 @@
 {
-  "versionCode": 9,
-  "version": "2.7",
-  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v9/tvdream.apk",
+  "versionCode": 10,
+  "version": "2.8",
+  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v10/tvdream.apk",
   "upcoming": [],
   "history": [
+    {
+      "code": 10,
+      "version": "2.8",
+      "date": "2026-12-26",
+      "notes": [
+        "رتّبنا الحقوق ومصادر المحتوى في أقسام يسهل تصفّحها بالريموت واللمس.",
+        "وضّحنا في قسم الخصوصية والمزامنة ما يرسله التطبيق عند إحصاء الأجهزة النشطة وتحديث المحتوى."
+      ]
+    },
     {
       "code": 9,
       "version": "2.7",
