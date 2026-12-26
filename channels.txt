@@ -5,7 +5,7 @@
 ## القرآن الكريم
 
 قطر قناة القرآن الكريم
-https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+https://www.youtube.com/watch?v=r2LbAGVxNRg
 
 مكة المكرمة
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
