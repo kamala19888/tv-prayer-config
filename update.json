@@ -1,10 +1,20 @@
 {
-  "versionCode": 18,
-  "version": "3.6",
-  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v18/tvdream.apk",
-  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v18/tvdream-compat.apk",
+  "versionCode": 19,
+  "version": "3.7",
+  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v19/tvdream.apk",
+  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v19/tvdream-compat.apk",
   "upcoming": [],
   "history": [
+    {
+      "code": 19,
+      "version": "3.7",
+      "date": "2026-12-27",
+      "notes": [
+        "إصلاح فتح القنوات وقوائم القرّاء والمصحف المعلّم على الهاتف.",
+        "إعدادات بتبويبات للهاتف وقائمة جانبية للتلفاز مع خيارات للقراءة والخلفية والساعة.",
+        "نقوش عربية خفيفة على القوائم وبطاقات الرئيسية."
+      ]
+    },
     {
       "code": 18,
       "version": "3.6",
