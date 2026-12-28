@@ -1,10 +1,23 @@
 {
-  "versionCode": 19,
-  "version": "3.7",
-  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v19/tvdream.apk",
-  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v19/tvdream-compat.apk",
+  "versionCode": 21,
+  "version": "3.8",
+  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v21/tvdream.apk",
+  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v21/tvdream-compat.apk",
   "upcoming": [],
   "history": [
+    {
+      "code": 21,
+      "version": "3.8",
+      "date": "2026-12-29",
+      "notes": [
+        "لوحة قيادة أفقية على الأجهزة الحديثة مع خرائط وثيمات وتسجيل الرحلات محليًا وخدمات الهاتف عبر النظام.",
+        "شرح عند أول فتح على الهاتف والتلفاز، ثم العودة إلى آخر قسم وموضع القراءة.",
+        "عودة قوائم القنوات والأناشيد من اللوحة، مع بقاء قسم مباشر في يوتيوب.",
+        "تحسين المسافات في الرئيسية والقوائم ومحاذاة المشغّل والإعدادات.",
+        "اختيار قارئ وسور للتنزيل وتخصيص الأذان العام والفجر بملفات محلية.",
+        "صور المساجد ونقوش هندسية وخط الرقعة للعناوين وحواف متناسقة للقوائم."
+      ]
+    },
     {
       "code": 19,
       "version": "3.7",
