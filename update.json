@@ -1,10 +1,27 @@
 {
-  "versionCode": 21,
+  "versionCode": 23,
   "version": "3.8",
-  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v21/tvdream.apk",
-  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v21/tvdream-compat.apk",
+  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v23/tvdream.apk",
+  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v23/tvdream-compat.apk",
   "upcoming": [],
   "history": [
+    {
+      "version": "3.8",
+      "code": 23,
+      "date": "2026-12-29",
+      "notes": [
+        "إصلاح فتح القوائم وتشغيل المحتوى والإعدادات مع الحفاظ على الأعمدة الصوتية المتحركة."
+      ]
+    },
+    {
+      "version": "3.8",
+      "code": 22,
+      "date": "2026-12-29",
+      "notes": [
+        "أعمدة صوتية أدق تتحرك مع شدة الصوت وتردّداته من دون إذن الميكروفون.",
+        "حلقات حول زر التشغيل أثناء الاستماع."
+      ]
+    },
     {
       "code": 21,
       "version": "3.8",
