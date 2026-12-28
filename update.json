@@ -1,10 +1,19 @@
 {
-  "versionCode": 25,
+  "versionCode": 26,
   "version": "3.8",
-  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v25/tvdream.apk",
-  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v25/tvdream-compat.apk",
+  "apk": "https://github.com/kamala19888/tv-prayer-config/releases/download/v26/tvdream.apk",
+  "apkCompat": "https://github.com/kamala19888/tv-prayer-config/releases/download/v26/tvdream-compat.apk",
   "upcoming": [],
   "history": [
+    {
+      "version": "3.8",
+      "code": 26,
+      "date": "2026-12-29",
+      "notes": [
+        "تنبيه عند فتح التطبيق إذا توفر تحديث جديد لجهازك، مع وصول مباشر إلى سجل التحديثات.",
+        "عرض رقم البناء بجانب رقم الإصدار."
+      ]
+    },
     {
       "version": "3.8",
       "code": 25,
